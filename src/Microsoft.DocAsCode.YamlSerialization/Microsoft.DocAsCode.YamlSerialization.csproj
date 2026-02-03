@@ -1,12 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <Import Project="../Shared/base.props" />
 
-  <PropertyGroup>
-    <!-- Override to net8.0 until .NET 9 SDK is available -->
-    <TargetFramework>net8.0</TargetFramework>
-  </PropertyGroup>
-
-  <ItemGroup>
+<ItemGroup>
     <PackageReference Include="YamlDotNet" Version="16.3.0" />
   </ItemGroup>
 </Project>
