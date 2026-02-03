@@ -1,12 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <Import Project="../Shared/test.base.props" />
 
-  <PropertyGroup>
-    <!-- Override to net8.0 until .NET 9 SDK is available -->
-    <TargetFramework>net8.0</TargetFramework>
-  </PropertyGroup>
-
   <ItemGroup>
     <ProjectReference Include="../../src/Microsoft.DocAsCode.YamlSerialization/Microsoft.DocAsCode.YamlSerialization.csproj" />
+    <ProjectReference Include="../../src/Microsoft.DocAsCode.Plugins/Microsoft.DocAsCode.Plugins.csproj" />
+    <ProjectReference Include="../../src/Microsoft.DocAsCode.Common/Microsoft.DocAsCode.Common.csproj" />
+    <ProjectReference Include="../Microsoft.DocAsCode.Tests.Common/Microsoft.DocAsCode.Tests.Common.csproj" />
   </ItemGroup>
 </Project>
