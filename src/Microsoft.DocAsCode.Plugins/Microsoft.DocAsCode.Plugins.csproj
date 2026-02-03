@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../Shared/base.props" />
+
+  <PropertyGroup>
+    <!-- Suppress obsolete API warnings for BinaryFormatter and serialization APIs that are still needed for compatibility -->
+    <NoWarn>$(NoWarn);SYSLIB0011;SYSLIB0003;SYSLIB0051;CS0672</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Collections.Immutable" Version="9.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>
