@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../Shared/base.props" />
+  <PropertyGroup>
+      <Description>Implements glob utility</Description>
+  </PropertyGroup>
+</Project>
